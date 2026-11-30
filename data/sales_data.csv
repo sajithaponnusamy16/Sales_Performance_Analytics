@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer,Region,Category,Product,Quantity,Sales,Profit
+10001,2025-11-24,Customer_027,North,Furniture,Chair,5,504.89,42.86
+10002,2025-10-30,Customer_155,North,Office Supplies,Notebook,1,205.52,22.23
+10003,2025-10-15,Customer_002,South,Furniture,Sofa,4,909.43,108.72
+10004,2025-12-24,Customer_087,North,Office Supplies,Printer Paper,5,327.85,94.85
+10005,2025-02-17,Customer_012,West,Office Supplies,Notebook,6,1698.04,341.19
+10006,2025-10-02,Customer_159,East,Furniture,Sofa,2,1113.04,286.44
+10007,2025-10-23,Customer_021,South,Furniture,Chair,1,1329.3,323.37
+10008,2025-02-21,Customer_095,East,Office Supplies,Printer Paper,8,1278.66,180.56
+10009,2025-04-18,Customer_187,South,Technology,Keyboard,2,1226.08,113.76
+10010,2025-03-25,Customer_143,South,Office Supplies,Stapler,5,1979.26,415.64
+10011,2025-12-17,Customer_103,East,Office Supplies,Notebook,4,1647.17,413.87
+10012,2025-02-03,Customer_165,West,Furniture,Bookcase,4,1317.77,196.23
+10013,2025-03-15,Customer_192,West,Office Supplies,Pen,4,1495.08,276.21
+10014,2025-10-26,Customer_127,North,Office Supplies,Printer Paper,4,1994.71,168.72
+10015,2025-01-25,Customer_017,West,Furniture,Table,3,1588.32,247.05
+10016,2025-07-15,Customer_003,North,Technology,Mouse,9,517.8,97.51
+10017,2025-12-16,Customer_117,North,Technology,Keyboard,6,240.87,38.22
+10018,2025-05-15,Customer_077,South,Technology,Monitor,9,1827.0,488.96
+10019,2025-03-20,Customer_001,East,Office Supplies,Pen,9,1907.93,535.38
+10020,2025-09-08,Customer_079,South,Furniture,Chair,6,1759.87,453.9
+10021,2025-01-30,Customer_195,South,Furniture,Chair,2,1469.18,373.18
+10022,2025-03-07,Customer_156,West,Technology,Mouse,9,346.95,63.12
+10023,2025-04-19,Customer_096,West,Technology,Monitor,5,810.0,176.52
+10024,2025-09-22,Customer_151,South,Office Supplies,Notebook,4,464.9,62.54
+10025,2025-10-29,Customer_018,North,Furniture,Chair,2,1421.53,92.0
+10026,2025-06-19,Customer_034,West,Furniture,Table,5,1344.58,139.24
+10027,2025-05-05,Customer_091,West,Office Supplies,Stapler,4,206.77,44.4
+10028,2025-07-30,Customer_028,South,Office Supplies,Notebook,2,140.01,32.49
+10029,2025-04-09,Customer_064,North,Furniture,Sofa,3,855.33,102.33
+10030,2025-08-15,Customer_004,North,Technology,Laptop,1,1311.25,242.77
+10031,2025-05-02,Customer_016,South,Furniture,Sofa,8,973.09,259.0
+10032,2025-07-14,Customer_074,West,Furniture,Sofa,5,1854.51,456.73
+10033,2025-12-23,Customer_015,North,Technology,Mouse,3,396.0,41.35
+10034,2025-06-10,Customer_136,South,Furniture,Chair,10,964.04,269.78
+10035,2025-01-30,Customer_061,West,Technology,Laptop,3,155.67,10.43
+10036,2025-03-03,Customer_108,East,Technology,Monitor,10,1197.15,245.23
+10037,2025-05-14,Customer_166,East,Furniture,Bookcase,4,545.92,45.16
+10038,2025-08-23,Customer_026,North,Office Supplies,Notebook,1,927.41,277.86
+10039,2025-10-03,Customer_063,East,Furniture,Bookcase,3,1867.85,504.72
+10040,2025-05-26,Customer_168,North,Furniture,Sofa,9,1413.01,286.73
+10041,2025-12-08,Customer_030,North,Technology,Keyboard,2,1879.08,157.04
+10042,2025-10-11,Customer_053,East,Furniture,Bookcase,5,1217.56,279.31
+10043,2025-09-16,Customer_071,North,Office Supplies,Printer Paper,1,202.75,31.61
+10044,2025-01-02,Customer_181,West,Office Supplies,Pen,5,339.93,54.54
+10045,2025-10-15,Customer_039,North,Furniture,Chair,2,1891.2,421.27
+10046,2025-07-09,Customer_011,East,Technology,Monitor,7,272.34,34.6
+10047,2025-04-18,Customer_105,South,Technology,Monitor,2,720.28,136.83
+10048,2025-05-02,Customer_086,West,Furniture,Table,7,69.08,16.17
+10049,2025-12-09,Customer_098,North,Technology,Monitor,5,335.21,75.53
+10050,2025-08-29,Customer_059,South,Furniture,Table,8,712.32,181.74
+10051,2025-01-13,Customer_198,East,Technology,Monitor,7,669.96,178.27
+10052,2025-06-29,Customer_067,South,Technology,Mouse,9,675.68,38.45
+10053,2025-10-25,Customer_081,West,Office Supplies,Notebook,2,1201.21,163.87
+10054,2025-11-07,Customer_012,West,Technology,Laptop,7,1801.02,175.63
+10055,2025-01-01,Customer_085,East,Technology,Monitor,6,873.97,251.02
+10056,2025-12-06,Customer_104,East,Furniture,Bookcase,9,632.38,96.18
+10057,2025-10-11,Customer_192,South,Furniture,Table,7,1336.56,193.52
+10058,2025-11-12,Customer_074,South,Technology,Keyboard,7,1104.92,55.36
+10059,2025-08-09,Customer_131,West,Technology,Keyboard,8,894.74,195.86
+10060,2025-03-28,Customer_086,North,Technology,Laptop,5,1040.59,216.69
+10061,2025-05-01,Customer_012,South,Technology,Keyboard,4,1616.99,140.42
+10062,2025-09-01,Customer_050,West,Technology,Laptop,8,840.59,174.37
+10063,2025-09-11,Customer_193,North,Office Supplies,Pen,3,1318.99,67.78
+10064,2025-08-06,Customer_032,West,Furniture,Table,9,939.81,177.95
+10065,2025-03-10,Customer_130,West,Office Supplies,Printer Paper,8,1233.05,283.38
+10066,2025-10-08,Customer_164,East,Office Supplies,Pen,8,911.14,216.8
+10067,2025-09-24,Customer_061,East,Office Supplies,Pen,5,890.95,203.48
+10068,2025-06-21,Customer_040,South,Office Supplies,Notebook,3,318.64,46.44
+10069,2025-02-02,Customer_053,West,Office Supplies,Stapler,6,1094.37,168.47
+10070,2025-07-19,Customer_091,East,Technology,Laptop,10,773.15,39.8
+10071,2025-07-19,Customer_008,West,Office Supplies,Pen,8,454.45,72.24
+10072,2025-06-22,Customer_160,North,Technology,Mouse,3,1684.2,471.38
+10073,2025-07-21,Customer_119,South,Technology,Laptop,2,1292.64,108.48
+10074,2025-01-26,Customer_195,West,Office Supplies,Stapler,6,439.09,57.83
+10075,2025-05-23,Customer_014,East,Office Supplies,Printer Paper,2,951.21,225.68
+10076,2025-04-25,Customer_052,North,Technology,Laptop,1,1513.38,434.95
+10077,2025-11-15,Customer_056,West,Furniture,Table,3,957.65,75.27
+10078,2025-12-25,Customer_184,North,Office Supplies,Printer Paper,3,1219.67,354.84
+10079,2025-03-25,Customer_174,West,Office Supplies,Notebook,10,70.84,9.07
+10080,2025-07-23,Customer_063,North,Technology,Monitor,2,1192.35,307.2
+10081,2025-12-23,Customer_110,East,Office Supplies,Notebook,10,1569.62,214.73
+10082,2025-02-05,Customer_028,West,Technology,Keyboard,1,1702.16,435.04
+10083,2025-07-05,Customer_167,East,Technology,Mouse,3,882.26,205.96
+10084,2025-11-12,Customer_069,East,Technology,Mouse,8,882.44,205.39
+10085,2025-05-06,Customer_157,West,Furniture,Bookcase,8,502.85,83.56
+10086,2025-06-22,Customer_067,East,Furniture,Sofa,6,380.04,39.16
+10087,2025-05-24,Customer_022,South,Technology,Keyboard,9,40.1,11.51
+10088,2025-07-28,Customer_005,North,Office Supplies,Pen,8,1298.89,224.33
+10089,2025-05-31,Customer_122,East,Furniture,Sofa,4,626.29,122.37
+10090,2025-08-06,Customer_065,South,Technology,Keyboard,6,1411.65,166.19
+10091,2025-03-03,Customer_196,South,Technology,Monitor,6,256.72,47.23
+10092,2025-04-09,Customer_135,East,Furniture,Sofa,5,1454.68,427.9
+10093,2025-02-21,Customer_182,South,Furniture,Bookcase,4,734.54,92.23
+10094,2025-05-21,Customer_164,West,Furniture,Chair,9,598.43,171.16
+10095,2025-02-22,Customer_014,East,Furniture,Bookcase,8,967.85,130.83
+10096,2025-09-02,Customer_176,North,Furniture,Chair,7,993.66,193.02
+10097,2025-03-19,Customer_196,West,Furniture,Bookcase,2,1987.96,158.27
+10098,2025-11-07,Customer_077,West,Technology,Monitor,9,773.15,214.26
+10099,2025-06-06,Customer_196,South,Technology,Laptop,10,1921.02,143.71
+10100,2025-11-17,Customer_020,South,Furniture,Bookcase,2,330.97,30.93
+10101,2025-01-02,Customer_074,East,Office Supplies,Stapler,10,950.43,55.28
+10102,2025-12-26,Customer_161,South,Office Supplies,Notebook,4,1849.34,456.71
+10103,2025-08-06,Customer_019,North,Furniture,Table,3,1818.65,466.77
+10104,2025-03-26,Customer_180,West,Office Supplies,Printer Paper,8,266.22,59.15
+10105,2025-05-20,Customer_111,East,Technology,Mouse,8,179.27,10.75
+10106,2025-11-06,Customer_148,North,Office Supplies,Notebook,2,473.27,103.44
+10107,2025-12-11,Customer_072,South,Office Supplies,Notebook,3,951.59,202.57
+10108,2025-10-27,Customer_083,North,Office Supplies,Stapler,2,950.62,144.58
+10109,2025-03-24,Customer_195,North,Office Supplies,Stapler,8,590.67,169.11
+10110,2025-08-21,Customer_104,North,Furniture,Bookcase,5,660.08,193.1
+10111,2025-12-03,Customer_160,West,Technology,Mouse,7,127.32,22.87
+10112,2025-11-17,Customer_074,West,Office Supplies,Notebook,4,548.77,45.41
+10113,2025-12-24,Customer_062,South,Office Supplies,Notebook,1,1946.83,393.68
+10114,2025-06-09,Customer_030,West,Technology,Laptop,9,827.82,87.89
+10115,2025-03-02,Customer_181,East,Technology,Monitor,8,1866.65,229.53
+10116,2025-08-01,Customer_049,South,Office Supplies,Stapler,4,924.44,79.65
+10117,2025-02-05,Customer_001,East,Office Supplies,Stapler,6,1869.81,330.83
+10118,2025-06-02,Customer_086,West,Technology,Mouse,3,904.16,154.69
+10119,2025-08-22,Customer_199,West,Office Supplies,Pen,4,1152.16,124.88
+10120,2025-01-23,Customer_167,South,Office Supplies,Stapler,7,784.44,169.38
+10121,2025-09-11,Customer_026,West,Furniture,Table,9,1931.4,256.87
+10122,2025-02-21,Customer_168,South,Technology,Mouse,1,1450.44,221.18
+10123,2025-02-08,Customer_021,East,Office Supplies,Printer Paper,6,1254.05,187.32
+10124,2025-12-12,Customer_125,North,Technology,Mouse,6,1261.06,342.83
+10125,2025-11-13,Customer_112,North,Furniture,Table,5,1994.9,472.18
+10126,2025-11-21,Customer_008,North,Technology,Laptop,8,349.4,43.63
+10127,2025-06-16,Customer_136,West,Furniture,Bookcase,6,762.19,65.85
+10128,2025-10-17,Customer_098,South,Technology,Monitor,3,366.64,74.2
+10129,2025-09-12,Customer_066,North,Technology,Monitor,4,933.08,105.9
+10130,2025-08-27,Customer_151,East,Office Supplies,Pen,2,894.62,122.02
+10131,2025-11-24,Customer_099,West,Office Supplies,Printer Paper,8,1693.7,169.04
+10132,2025-02-24,Customer_180,East,Furniture,Sofa,10,730.74,90.59
+10133,2025-01-12,Customer_200,North,Technology,Mouse,5,36.03,9.59
+10134,2025-11-07,Customer_091,South,Technology,Mouse,5,1555.97,167.31
+10135,2025-11-22,Customer_166,North,Furniture,Bookcase,3,1263.93,348.66
+10136,2025-06-08,Customer_076,East,Office Supplies,Notebook,10,742.43,61.51
+10137,2025-08-01,Customer_094,East,Furniture,Table,3,1577.3,424.48
+10138,2025-03-26,Customer_030,West,Office Supplies,Stapler,5,1498.19,201.77
+10139,2025-02-08,Customer_094,North,Furniture,Table,7,1935.19,486.02
+10140,2025-07-22,Customer_192,East,Furniture,Bookcase,9,264.71,37.63
+10141,2025-10-27,Customer_159,East,Office Supplies,Printer Paper,2,1356.18,227.66
+10142,2025-11-09,Customer_105,North,Furniture,Chair,8,1820.59,228.57
+10143,2025-03-13,Customer_061,South,Furniture,Chair,5,1991.94,157.42
+10144,2025-07-18,Customer_040,West,Office Supplies,Printer Paper,9,849.87,200.2
+10145,2025-12-02,Customer_009,East,Furniture,Sofa,10,828.07,238.39
+10146,2025-04-22,Customer_176,East,Office Supplies,Stapler,4,1713.79,128.26
+10147,2025-10-06,Customer_032,West,Technology,Keyboard,1,808.32,78.77
+10148,2025-02-16,Customer_086,South,Technology,Monitor,10,1942.76,121.7
+10149,2025-03-06,Customer_151,South,Technology,Monitor,2,1663.04,313.57
+10150,2025-04-30,Customer_038,South,Office Supplies,Pen,10,25.61,6.78
+10151,2025-10-04,Customer_004,East,Office Supplies,Pen,2,1328.89,75.01
+10152,2025-05-02,Customer_190,West,Technology,Keyboard,1,365.01,23.03
+10153,2025-09-27,Customer_152,North,Furniture,Chair,8,907.58,127.52
+10154,2025-08-20,Customer_169,East,Technology,Monitor,10,105.86,26.02
+10155,2025-08-23,Customer_110,North,Technology,Laptop,1,1997.2,522.92
+10156,2025-09-09,Customer_038,North,Technology,Mouse,2,1800.55,235.02
+10157,2025-03-06,Customer_117,West,Office Supplies,Printer Paper,7,1989.36,363.34
+10158,2025-02-20,Customer_116,South,Technology,Laptop,9,1447.26,150.16
+10159,2025-07-31,Customer_110,East,Office Supplies,Stapler,7,843.66,62.24
+10160,2025-12-07,Customer_024,North,Office Supplies,Printer Paper,3,1379.91,232.61
+10161,2025-02-17,Customer_151,East,Office Supplies,Notebook,6,1627.3,307.71
+10162,2025-12-10,Customer_109,North,Furniture,Sofa,6,1749.74,499.17
+10163,2025-05-28,Customer_040,West,Technology,Keyboard,6,225.13,39.81
+10164,2025-04-25,Customer_147,South,Furniture,Bookcase,9,747.77,179.95
+10165,2025-08-08,Customer_069,North,Technology,Laptop,10,1859.59,478.59
+10166,2025-04-03,Customer_037,West,Office Supplies,Printer Paper,6,715.03,68.18
+10167,2025-02-05,Customer_108,West,Furniture,Chair,2,1497.3,155.39
+10168,2025-06-24,Customer_146,North,Furniture,Bookcase,5,1448.76,353.8
+10169,2025-01-27,Customer_114,West,Furniture,Table,10,118.53,8.34
+10170,2025-09-06,Customer_030,East,Technology,Mouse,7,560.87,133.9
+10171,2025-08-09,Customer_012,South,Furniture,Bookcase,10,983.53,213.21
+10172,2025-07-22,Customer_197,South,Technology,Laptop,1,424.76,121.62
+10173,2025-05-11,Customer_045,South,Office Supplies,Printer Paper,2,35.31,8.36
+10174,2025-07-14,Customer_091,North,Technology,Monitor,9,1126.27,244.41
+10175,2025-07-23,Customer_081,West,Technology,Laptop,7,57.11,16.01
+10176,2025-10-21,Customer_084,South,Office Supplies,Stapler,5,248.04,13.7
+10177,2025-11-13,Customer_112,West,Office Supplies,Printer Paper,2,884.69,67.65
+10178,2025-09-26,Customer_200,South,Furniture,Sofa,5,1496.69,157.74
+10179,2025-02-09,Customer_090,East,Technology,Laptop,9,1029.71,284.69
+10180,2025-11-27,Customer_155,South,Furniture,Table,2,309.96,30.78
+10181,2025-12-02,Customer_149,West,Furniture,Table,8,938.63,179.22
+10182,2025-12-15,Customer_114,East,Technology,Keyboard,6,318.9,21.39
+10183,2025-05-21,Customer_116,North,Technology,Laptop,6,1024.53,130.73
+10184,2025-01-30,Customer_024,West,Office Supplies,Printer Paper,2,1296.44,381.6
+10185,2025-08-25,Customer_049,East,Technology,Laptop,8,1819.92,351.09
+10186,2025-11-06,Customer_088,North,Office Supplies,Pen,1,912.04,230.51
+10187,2025-09-16,Customer_113,South,Technology,Monitor,1,510.53,81.4
+10188,2025-07-06,Customer_154,North,Office Supplies,Printer Paper,7,829.36,111.63
+10189,2025-11-20,Customer_099,East,Technology,Keyboard,2,672.79,127.49
+10190,2025-05-10,Customer_090,East,Technology,Monitor,6,181.37,39.16
+10191,2025-12-02,Customer_080,West,Technology,Mouse,3,1198.18,340.88
+10192,2025-11-26,Customer_131,East,Office Supplies,Pen,9,205.04,44.62
+10193,2025-01-10,Customer_197,West,Office Supplies,Printer Paper,3,1903.32,257.77
+10194,2025-04-09,Customer_026,North,Furniture,Table,3,172.79,45.12
+10195,2025-12-05,Customer_178,South,Office Supplies,Pen,10,765.91,69.36
+10196,2025-08-13,Customer_114,East,Furniture,Sofa,6,1359.2,148.67
+10197,2025-08-18,Customer_050,East,Furniture,Table,5,1931.88,475.42
+10198,2025-12-14,Customer_129,West,Technology,Mouse,8,1543.49,377.43
+10199,2025-03-24,Customer_096,North,Furniture,Table,5,123.32,20.98
+10200,2025-12-31,Customer_116,South,Technology,Laptop,5,186.07,16.76
+10201,2025-08-12,Customer_107,North,Furniture,Table,8,1771.57,500.68
+10202,2025-07-22,Customer_058,North,Technology,Keyboard,4,784.61,55.24
+10203,2025-06-13,Customer_121,South,Furniture,Bookcase,3,292.45,35.6
+10204,2025-12-28,Customer_066,South,Office Supplies,Stapler,10,30.4,2.12
+10205,2025-03-18,Customer_032,North,Technology,Mouse,2,1556.82,170.33
+10206,2025-05-03,Customer_153,North,Office Supplies,Stapler,2,239.5,66.17
+10207,2025-11-20,Customer_091,South,Technology,Monitor,3,596.72,30.07
+10208,2025-10-20,Customer_135,North,Office Supplies,Pen,2,1056.5,148.07
+10209,2025-07-19,Customer_005,East,Office Supplies,Notebook,7,1962.46,222.57
+10210,2025-02-04,Customer_086,South,Office Supplies,Pen,2,1547.57,361.82
+10211,2025-01-23,Customer_179,West,Office Supplies,Printer Paper,3,1664.16,368.06
+10212,2025-11-20,Customer_010,East,Furniture,Table,2,1437.77,411.06
+10213,2025-04-14,Customer_102,West,Furniture,Table,1,644.88,82.23
+10214,2025-05-10,Customer_168,East,Furniture,Table,5,726.81,178.22
+10215,2025-05-20,Customer_099,East,Furniture,Bookcase,7,1781.18,420.05
+10216,2025-04-06,Customer_022,West,Office Supplies,Stapler,6,1850.13,332.69
+10217,2025-02-10,Customer_084,East,Office Supplies,Pen,9,601.66,45.52
+10218,2025-06-06,Customer_011,East,Office Supplies,Stapler,3,1385.73,191.07
+10219,2025-11-11,Customer_094,South,Office Supplies,Printer Paper,1,168.58,35.3
+10220,2025-01-16,Customer_166,East,Furniture,Sofa,1,269.94,29.42
+10221,2025-07-05,Customer_095,East,Office Supplies,Notebook,10,323.81,52.61
+10222,2025-08-16,Customer_072,South,Furniture,Table,9,746.56,96.0
+10223,2025-02-28,Customer_031,East,Furniture,Table,8,1045.14,290.95
+10224,2025-05-14,Customer_126,South,Technology,Mouse,4,1992.8,241.91
+10225,2025-03-04,Customer_023,East,Furniture,Chair,8,361.86,82.63
+10226,2025-12-08,Customer_041,South,Office Supplies,Notebook,9,1093.5,298.34
+10227,2025-07-05,Customer_061,West,Technology,Monitor,2,1970.56,488.73
+10228,2025-01-14,Customer_157,North,Office Supplies,Printer Paper,8,1611.25,302.77
+10229,2025-02-03,Customer_148,North,Office Supplies,Stapler,8,1060.88,257.04
+10230,2025-03-06,Customer_033,South,Office Supplies,Notebook,8,942.35,169.0
+10231,2025-03-08,Customer_042,East,Office Supplies,Notebook,2,1045.84,131.81
+10232,2025-12-30,Customer_065,South,Furniture,Bookcase,9,1791.95,468.57
+10233,2025-11-22,Customer_024,South,Technology,Keyboard,3,1257.54,256.04
+10234,2025-10-31,Customer_155,East,Technology,Monitor,3,1324.29,304.8
+10235,2025-10-16,Customer_148,East,Furniture,Chair,2,110.01,23.14
+10236,2025-11-30,Customer_161,East,Furniture,Sofa,10,1285.2,224.28
+10237,2025-11-25,Customer_077,West,Office Supplies,Stapler,4,1613.28,356.93
+10238,2025-02-07,Customer_053,East,Technology,Laptop,3,890.42,152.32
+10239,2025-11-07,Customer_103,South,Furniture,Bookcase,6,1473.72,390.82
+10240,2025-07-09,Customer_116,South,Technology,Laptop,6,498.64,40.21
+10241,2025-03-14,Customer_108,South,Furniture,Chair,5,1891.86,503.31
+10242,2025-03-23,Customer_132,West,Office Supplies,Printer Paper,4,1530.98,267.26
+10243,2025-09-13,Customer_118,South,Office Supplies,Stapler,1,198.3,29.41
+10244,2025-04-21,Customer_168,West,Technology,Keyboard,1,120.07,20.86
+10245,2025-05-27,Customer_187,East,Technology,Laptop,2,873.24,236.31
+10246,2025-07-26,Customer_093,East,Office Supplies,Notebook,7,121.29,23.1
+10247,2025-02-07,Customer_175,North,Office Supplies,Stapler,9,573.85,170.59
+10248,2025-03-07,Customer_094,South,Furniture,Sofa,6,1593.9,214.81
+10249,2025-04-12,Customer_183,East,Technology,Mouse,9,99.7,5.95
+10250,2025-08-31,Customer_084,East,Technology,Mouse,3,1220.4,218.3
+10251,2025-03-25,Customer_137,West,Office Supplies,Printer Paper,10,686.02,176.36
+10252,2025-12-29,Customer_173,North,Technology,Keyboard,8,1635.18,232.34
+10253,2025-08-02,Customer_168,South,Technology,Keyboard,1,1201.88,139.88
+10254,2025-01-27,Customer_199,West,Technology,Mouse,3,1057.98,243.65
+10255,2025-03-17,Customer_049,North,Technology,Monitor,1,1153.69,259.73
+10256,2025-08-14,Customer_129,West,Office Supplies,Stapler,3,837.66,84.58
+10257,2025-02-01,Customer_170,West,Technology,Monitor,9,430.54,56.51
+10258,2025-09-27,Customer_140,East,Office Supplies,Printer Paper,3,930.13,170.48
+10259,2025-12-13,Customer_072,East,Technology,Keyboard,10,978.68,283.17
+10260,2025-04-26,Customer_123,East,Office Supplies,Printer Paper,4,1386.68,238.86
+10261,2025-10-14,Customer_098,West,Technology,Keyboard,5,261.31,57.27
+10262,2025-06-26,Customer_089,West,Furniture,Bookcase,1,589.51,134.72
+10263,2025-12-02,Customer_144,East,Office Supplies,Stapler,4,420.09,77.57
+10264,2025-03-12,Customer_058,South,Furniture,Table,4,120.52,33.3
+10265,2025-01-27,Customer_198,South,Furniture,Sofa,6,1440.37,108.22
+10266,2025-01-03,Customer_122,West,Technology,Monitor,7,1312.73,354.65
+10267,2025-11-30,Customer_197,North,Furniture,Bookcase,6,585.12,37.91
+10268,2025-11-30,Customer_010,South,Technology,Monitor,9,1482.6,389.31
+10269,2025-08-02,Customer_192,East,Furniture,Chair,7,1580.16,152.61
+10270,2025-01-20,Customer_086,East,Furniture,Bookcase,10,1213.51,342.35
+10271,2025-08-21,Customer_050,North,Technology,Mouse,3,1705.1,284.76
+10272,2025-06-19,Customer_087,East,Furniture,Sofa,5,1442.82,77.22
+10273,2025-10-18,Customer_104,West,Technology,Monitor,3,1229.69,257.84
+10274,2025-09-21,Customer_036,West,Office Supplies,Notebook,7,1345.13,129.4
+10275,2025-06-15,Customer_069,East,Furniture,Chair,5,779.48,126.03
+10276,2025-06-04,Customer_016,North,Technology,Laptop,5,1314.29,293.34
+10277,2025-08-27,Customer_181,East,Office Supplies,Pen,7,1378.43,387.03
+10278,2025-12-20,Customer_035,West,Furniture,Bookcase,6,1236.96,129.61
+10279,2025-03-20,Customer_194,South,Office Supplies,Printer Paper,7,1409.84,392.22
+10280,2025-05-07,Customer_020,North,Technology,Laptop,9,904.56,204.38
+10281,2025-02-01,Customer_134,West,Technology,Monitor,10,1082.59,98.66
+10282,2025-03-01,Customer_115,North,Technology,Monitor,10,987.88,271.39
+10283,2025-08-21,Customer_173,East,Furniture,Sofa,8,1136.54,215.6
+10284,2025-01-12,Customer_012,West,Office Supplies,Printer Paper,1,1496.69,291.22
+10285,2025-06-26,Customer_018,West,Technology,Laptop,9,1988.36,563.99
+10286,2025-01-17,Customer_187,West,Office Supplies,Stapler,3,1542.56,372.46
+10287,2025-07-11,Customer_170,South,Office Supplies,Stapler,7,763.78,168.55
+10288,2025-12-01,Customer_033,South,Office Supplies,Notebook,3,1985.84,294.43
+10289,2025-01-02,Customer_137,West,Furniture,Bookcase,8,1353.53,251.91
+10290,2025-04-28,Customer_186,North,Furniture,Sofa,6,327.14,31.77
+10291,2025-01-17,Customer_005,South,Technology,Mouse,10,1536.79,416.38
+10292,2025-04-16,Customer_181,North,Furniture,Chair,10,86.48,17.25
+10293,2025-05-06,Customer_194,North,Technology,Laptop,7,889.15,164.44
+10294,2025-03-13,Customer_082,East,Technology,Keyboard,4,1635.26,380.82
+10295,2025-05-02,Customer_016,South,Office Supplies,Pen,9,457.66,57.26
+10296,2025-11-17,Customer_165,West,Technology,Mouse,9,1001.33,293.46
+10297,2025-09-26,Customer_194,West,Office Supplies,Stapler,7,315.45,45.46
+10298,2025-05-04,Customer_144,West,Furniture,Bookcase,3,1615.44,450.2
+10299,2025-08-02,Customer_166,North,Technology,Monitor,7,500.86,50.5
+10300,2025-08-19,Customer_069,West,Office Supplies,Notebook,9,1454.68,142.01
+10301,2025-12-11,Customer_186,South,Technology,Laptop,2,392.56,94.38
+10302,2025-09-03,Customer_049,North,Furniture,Bookcase,5,1914.9,103.09
+10303,2025-09-03,Customer_199,East,Furniture,Table,7,1831.95,344.44
+10304,2025-07-14,Customer_128,West,Office Supplies,Printer Paper,5,537.89,95.85
+10305,2025-02-20,Customer_106,North,Technology,Mouse,6,1830.37,261.15
+10306,2025-10-16,Customer_149,West,Furniture,Table,1,536.33,152.15
+10307,2025-06-01,Customer_063,West,Furniture,Table,6,475.44,91.5
+10308,2025-10-09,Customer_186,West,Technology,Keyboard,5,1531.45,263.65
+10309,2025-08-24,Customer_048,North,Furniture,Bookcase,3,297.12,55.45
+10310,2025-09-26,Customer_162,South,Furniture,Chair,1,1533.39,234.76
+10311,2025-02-04,Customer_016,West,Technology,Monitor,1,453.06,74.3
+10312,2025-12-04,Customer_005,East,Office Supplies,Notebook,1,1073.78,164.11
+10313,2025-10-02,Customer_046,North,Office Supplies,Notebook,9,1630.05,356.18
+10314,2025-02-19,Customer_091,East,Technology,Monitor,4,400.03,72.65
+10315,2025-07-23,Customer_179,South,Furniture,Bookcase,7,928.82,102.92
+10316,2025-06-03,Customer_142,West,Technology,Laptop,1,205.13,29.71
+10317,2025-01-29,Customer_166,East,Technology,Laptop,3,183.72,48.01
+10318,2025-10-17,Customer_146,West,Furniture,Chair,4,438.61,117.12
+10319,2025-05-19,Customer_009,South,Furniture,Chair,5,1800.64,343.7
+10320,2025-06-11,Customer_102,North,Furniture,Table,10,305.5,77.96
+10321,2025-06-03,Customer_139,East,Furniture,Table,10,1672.61,246.36
+10322,2025-07-16,Customer_014,North,Technology,Monitor,2,1011.57,296.98
+10323,2025-08-12,Customer_153,West,Furniture,Chair,6,1218.23,247.87
+10324,2025-06-17,Customer_097,West,Furniture,Bookcase,8,991.39,137.76
+10325,2025-04-06,Customer_064,North,Technology,Mouse,2,1548.89,191.82
+10326,2025-02-12,Customer_190,West,Office Supplies,Pen,7,1429.12,297.94
+10327,2025-06-12,Customer_093,East,Office Supplies,Notebook,2,30.29,3.85
+10328,2025-02-22,Customer_132,West,Furniture,Chair,3,873.34,165.28
+10329,2025-02-22,Customer_084,West,Furniture,Chair,6,1117.36,222.61
+10330,2025-01-07,Customer_144,South,Office Supplies,Stapler,7,1562.75,361.32
+10331,2025-10-20,Customer_069,West,Technology,Monitor,7,355.61,41.69
+10332,2025-03-16,Customer_020,East,Furniture,Table,7,566.4,70.76
+10333,2025-05-09,Customer_035,East,Furniture,Sofa,10,1241.0,204.1
+10334,2025-01-04,Customer_113,East,Office Supplies,Printer Paper,10,772.18,205.05
+10335,2025-08-09,Customer_052,West,Technology,Monitor,5,654.92,187.84
+10336,2025-06-10,Customer_126,South,Furniture,Sofa,6,597.07,133.59
+10337,2025-06-16,Customer_052,South,Office Supplies,Printer Paper,7,742.73,210.21
+10338,2025-12-16,Customer_075,North,Technology,Laptop,8,1887.09,193.26
+10339,2025-07-29,Customer_169,South,Technology,Mouse,3,1274.01,140.78
+10340,2025-08-05,Customer_103,West,Office Supplies,Notebook,8,1981.59,336.49
+10341,2025-10-06,Customer_028,South,Furniture,Bookcase,9,1195.76,333.14
+10342,2025-12-03,Customer_166,West,Technology,Keyboard,3,1301.06,79.46
+10343,2025-06-19,Customer_192,South,Office Supplies,Notebook,1,215.24,22.71
+10344,2025-08-17,Customer_129,South,Office Supplies,Stapler,8,1549.24,305.43
+10345,2025-06-26,Customer_022,North,Furniture,Sofa,2,604.96,169.47
+10346,2025-03-14,Customer_124,East,Office Supplies,Printer Paper,6,921.56,93.74
+10347,2025-09-01,Customer_182,North,Furniture,Sofa,8,651.44,81.47
+10348,2025-01-12,Customer_133,South,Office Supplies,Notebook,3,1861.25,437.62
+10349,2025-10-10,Customer_104,South,Furniture,Bookcase,9,864.21,143.04
+10350,2025-04-06,Customer_051,West,Technology,Mouse,7,77.8,15.83
+10351,2025-10-31,Customer_193,North,Office Supplies,Stapler,1,1415.38,143.58
+10352,2025-10-23,Customer_068,West,Furniture,Table,6,665.45,109.39
+10353,2025-09-28,Customer_030,East,Technology,Keyboard,10,789.51,116.95
+10354,2025-06-30,Customer_173,South,Office Supplies,Pen,5,1838.99,363.28
+10355,2025-06-10,Customer_037,West,Furniture,Table,5,251.56,36.06
+10356,2025-08-03,Customer_163,South,Technology,Monitor,10,779.75,75.2
+10357,2025-10-12,Customer_116,North,Furniture,Sofa,5,297.79,38.31
+10358,2025-07-03,Customer_144,West,Furniture,Sofa,3,406.35,59.32
+10359,2025-07-29,Customer_043,North,Technology,Mouse,7,1426.08,229.55
+10360,2025-10-17,Customer_074,South,Furniture,Table,5,84.74,9.0
+10361,2025-08-23,Customer_069,East,Technology,Mouse,9,1031.4,199.24
+10362,2025-10-05,Customer_189,South,Furniture,Sofa,9,452.71,70.75
+10363,2025-06-02,Customer_113,North,Furniture,Sofa,5,710.18,180.52
+10364,2025-05-02,Customer_036,South,Furniture,Bookcase,10,1272.89,116.46
+10365,2025-04-16,Customer_083,East,Furniture,Bookcase,9,576.55,106.48
+10366,2025-05-29,Customer_025,South,Technology,Keyboard,9,1971.27,433.33
+10367,2025-07-30,Customer_038,East,Furniture,Bookcase,3,1408.82,117.18
+10368,2025-05-07,Customer_161,West,Technology,Mouse,8,301.5,62.74
+10369,2025-07-12,Customer_178,East,Office Supplies,Notebook,2,817.64,194.15
+10370,2025-08-21,Customer_188,North,Office Supplies,Printer Paper,10,24.9,6.06
+10371,2025-08-23,Customer_110,South,Technology,Keyboard,2,1595.44,238.4
+10372,2025-09-11,Customer_145,West,Office Supplies,Printer Paper,5,688.76,133.95
+10373,2025-06-25,Customer_118,North,Technology,Laptop,1,217.16,53.42
+10374,2025-03-05,Customer_052,South,Furniture,Sofa,8,21.34,6.18
+10375,2025-11-29,Customer_022,East,Office Supplies,Pen,5,204.81,28.7
+10376,2025-12-07,Customer_180,South,Technology,Monitor,1,804.76,101.7
+10377,2025-08-08,Customer_034,South,Technology,Laptop,2,22.15,3.75
+10378,2025-09-23,Customer_031,West,Technology,Mouse,1,35.96,4.89
+10379,2025-12-22,Customer_027,North,Furniture,Sofa,2,473.31,34.24
+10380,2025-06-10,Customer_035,South,Office Supplies,Printer Paper,3,777.79,197.05
+10381,2025-02-05,Customer_185,South,Technology,Laptop,10,1307.04,209.16
+10382,2025-11-18,Customer_056,North,Technology,Monitor,7,1239.83,199.11
+10383,2025-02-21,Customer_110,East,Furniture,Chair,10,1465.42,202.06
+10384,2025-03-13,Customer_185,East,Furniture,Bookcase,2,511.37,102.4
+10385,2025-12-20,Customer_192,West,Furniture,Bookcase,4,1045.14,185.39
+10386,2025-06-01,Customer_128,North,Technology,Laptop,4,999.88,78.18
+10387,2025-09-28,Customer_146,West,Furniture,Bookcase,6,281.33,74.61
+10388,2025-07-07,Customer_005,North,Technology,Monitor,8,1909.82,463.31
+10389,2025-01-08,Customer_102,East,Office Supplies,Pen,1,1846.71,530.32
+10390,2025-11-18,Customer_138,South,Technology,Mouse,7,1409.59,99.53
+10391,2025-05-23,Customer_040,East,Furniture,Bookcase,2,1032.38,104.06
+10392,2025-07-20,Customer_062,North,Technology,Laptop,5,1403.38,326.27
+10393,2025-05-06,Customer_080,South,Furniture,Sofa,2,917.68,185.56
+10394,2025-03-03,Customer_134,East,Furniture,Table,1,344.39,99.27
+10395,2025-03-27,Customer_008,East,Office Supplies,Pen,5,1471.21,116.98
+10396,2025-08-08,Customer_020,West,Office Supplies,Notebook,5,1430.4,277.73
+10397,2025-08-22,Customer_095,South,Technology,Keyboard,1,1009.23,193.49
+10398,2025-05-11,Customer_004,South,Furniture,Chair,4,1486.74,75.29
+10399,2025-01-24,Customer_010,West,Office Supplies,Printer Paper,7,1842.05,174.52
+10400,2025-04-25,Customer_020,East,Office Supplies,Pen,7,1833.39,238.31
+10401,2025-03-03,Customer_012,West,Technology,Laptop,3,461.91,82.66
+10402,2025-02-05,Customer_003,East,Office Supplies,Printer Paper,5,668.06,125.78
+10403,2025-04-13,Customer_127,South,Office Supplies,Printer Paper,10,500.32,71.08
+10404,2025-10-07,Customer_139,East,Furniture,Table,1,1866.15,104.46
+10405,2025-11-22,Customer_189,East,Technology,Laptop,6,22.89,4.91
+10406,2025-02-23,Customer_037,East,Furniture,Table,7,994.22,64.6
+10407,2025-02-17,Customer_118,North,Furniture,Table,9,837.85,229.48
+10408,2025-10-25,Customer_112,South,Furniture,Table,7,168.16,32.28
+10409,2025-05-02,Customer_189,East,Office Supplies,Printer Paper,6,1853.56,274.77
+10410,2025-06-12,Customer_200,North,Office Supplies,Printer Paper,4,167.88,16.9
+10411,2025-03-21,Customer_138,East,Furniture,Table,8,942.79,142.95
+10412,2025-04-17,Customer_041,East,Office Supplies,Printer Paper,8,544.72,43.57
+10413,2025-12-27,Customer_024,South,Technology,Laptop,4,1675.13,221.03
+10414,2025-07-02,Customer_008,West,Office Supplies,Notebook,5,535.13,159.29
+10415,2025-08-20,Customer_036,North,Technology,Monitor,2,934.85,234.62
+10416,2025-01-07,Customer_176,North,Furniture,Table,3,412.3,61.9
+10417,2025-10-26,Customer_166,West,Technology,Keyboard,2,63.16,4.18
+10418,2025-03-07,Customer_044,West,Furniture,Bookcase,2,104.54,17.28
+10419,2025-07-22,Customer_055,South,Office Supplies,Notebook,7,1372.76,127.94
+10420,2025-05-21,Customer_063,East,Office Supplies,Stapler,3,88.61,18.15
+10421,2025-09-13,Customer_108,South,Office Supplies,Stapler,1,193.69,28.23
+10422,2025-11-26,Customer_183,East,Technology,Monitor,9,1593.8,473.92
+10423,2025-09-03,Customer_100,East,Technology,Mouse,6,1827.1,320.84
+10424,2025-04-03,Customer_200,East,Furniture,Bookcase,10,453.66,124.28
+10425,2025-01-30,Customer_026,South,Office Supplies,Printer Paper,10,1999.22,586.76
+10426,2025-12-03,Customer_015,South,Furniture,Bookcase,9,1636.24,457.03
+10427,2025-10-22,Customer_189,East,Office Supplies,Printer Paper,3,368.68,73.05
+10428,2025-10-30,Customer_049,West,Furniture,Bookcase,10,1135.94,216.71
+10429,2025-10-05,Customer_155,South,Office Supplies,Pen,8,95.17,6.09
+10430,2025-01-11,Customer_034,East,Technology,Mouse,1,676.83,137.76
+10431,2025-04-01,Customer_037,North,Office Supplies,Notebook,1,312.47,70.67
+10432,2025-09-27,Customer_151,North,Office Supplies,Notebook,6,1414.99,304.98
+10433,2025-06-22,Customer_112,West,Office Supplies,Printer Paper,3,1952.2,455.03
+10434,2025-11-29,Customer_092,South,Office Supplies,Pen,9,1393.25,393.19
+10435,2025-12-07,Customer_033,South,Technology,Monitor,7,627.51,139.39
+10436,2025-01-01,Customer_157,South,Technology,Mouse,10,84.12,16.87
+10437,2025-11-24,Customer_061,East,Technology,Laptop,8,298.47,70.54
+10438,2025-06-13,Customer_064,North,Furniture,Chair,6,904.33,105.18
+10439,2025-06-29,Customer_108,South,Office Supplies,Notebook,1,115.33,18.4
+10440,2025-07-31,Customer_123,South,Office Supplies,Stapler,6,1101.13,82.98
+10441,2025-03-25,Customer_027,North,Office Supplies,Notebook,1,603.92,78.32
+10442,2025-06-25,Customer_024,East,Furniture,Sofa,3,1469.33,274.41
+10443,2025-11-01,Customer_156,West,Technology,Mouse,1,874.02,186.52
+10444,2025-03-22,Customer_179,East,Furniture,Chair,6,426.99,41.63
+10445,2025-12-05,Customer_141,West,Office Supplies,Printer Paper,4,209.91,31.11
+10446,2025-03-20,Customer_170,West,Furniture,Bookcase,1,866.66,107.15
+10447,2025-04-13,Customer_021,West,Furniture,Chair,4,358.25,44.05
+10448,2025-03-01,Customer_024,West,Office Supplies,Stapler,8,988.41,212.77
+10449,2025-04-05,Customer_113,West,Office Supplies,Stapler,6,389.43,23.82
+10450,2025-05-15,Customer_171,North,Furniture,Bookcase,10,142.05,33.82
+10451,2025-02-13,Customer_059,North,Technology,Keyboard,9,839.69,200.78
+10452,2025-07-18,Customer_147,South,Technology,Mouse,9,1380.39,392.16
+10453,2025-09-01,Customer_129,South,Office Supplies,Notebook,7,1807.5,413.15
+10454,2025-03-03,Customer_033,North,Office Supplies,Pen,3,1944.89,490.34
+10455,2025-08-05,Customer_153,East,Furniture,Sofa,4,1994.59,412.49
+10456,2025-06-13,Customer_084,East,Technology,Laptop,2,788.44,117.74
+10457,2025-09-24,Customer_029,West,Office Supplies,Notebook,10,1183.4,290.43
+10458,2025-03-18,Customer_074,East,Furniture,Chair,2,1134.11,85.34
+10459,2025-07-30,Customer_045,East,Office Supplies,Stapler,8,1152.61,193.94
+10460,2025-07-26,Customer_177,South,Furniture,Sofa,1,803.67,216.78
+10461,2025-01-26,Customer_078,East,Technology,Mouse,5,1796.12,98.89
+10462,2025-05-24,Customer_114,East,Office Supplies,Notebook,4,286.08,83.98
+10463,2025-05-18,Customer_055,West,Technology,Mouse,10,1298.2,125.9
+10464,2025-09-06,Customer_080,West,Technology,Keyboard,1,1040.23,93.35
+10465,2025-03-11,Customer_015,South,Technology,Laptop,3,401.67,103.72
+10466,2025-01-17,Customer_119,West,Office Supplies,Notebook,6,1415.18,167.69
+10467,2025-11-22,Customer_046,West,Furniture,Chair,4,757.48,150.37
+10468,2025-10-28,Customer_192,North,Technology,Keyboard,6,343.76,94.06
+10469,2025-05-26,Customer_055,South,Furniture,Sofa,1,342.56,66.14
+10470,2025-11-28,Customer_200,North,Furniture,Table,5,1310.14,233.62
+10471,2025-08-31,Customer_156,East,Furniture,Table,10,1605.71,170.11
+10472,2025-12-31,Customer_118,East,Technology,Keyboard,7,1793.06,471.39
+10473,2025-04-22,Customer_027,North,Office Supplies,Printer Paper,9,1652.14,246.64
+10474,2025-09-19,Customer_077,North,Technology,Keyboard,9,1301.74,263.29
+10475,2025-09-04,Customer_067,East,Furniture,Bookcase,5,1288.38,341.9
+10476,2025-04-07,Customer_154,West,Furniture,Table,1,1614.75,404.64
+10477,2025-12-05,Customer_067,West,Office Supplies,Pen,1,1317.69,394.47
+10478,2025-07-27,Customer_049,East,Office Supplies,Notebook,10,1421.98,274.46
+10479,2025-04-24,Customer_169,South,Technology,Mouse,6,1024.48,267.75
+10480,2025-05-31,Customer_144,South,Furniture,Sofa,3,1487.02,343.94
+10481,2025-12-15,Customer_079,West,Office Supplies,Notebook,4,723.46,170.77
+10482,2025-06-19,Customer_121,North,Office Supplies,Printer Paper,10,602.22,158.27
+10483,2025-11-21,Customer_175,West,Technology,Laptop,8,1781.06,311.9
+10484,2025-09-29,Customer_052,East,Office Supplies,Stapler,1,1744.28,152.96
+10485,2025-07-29,Customer_200,North,Technology,Mouse,3,646.44,147.98
+10486,2025-09-07,Customer_071,South,Office Supplies,Pen,6,1276.31,65.32
+10487,2025-03-28,Customer_034,West,Technology,Monitor,8,1574.72,385.71
+10488,2025-11-21,Customer_010,South,Office Supplies,Stapler,7,1931.35,281.65
+10489,2025-07-11,Customer_161,South,Furniture,Bookcase,9,397.34,87.09
+10490,2025-04-26,Customer_151,East,Technology,Keyboard,5,275.28,40.16
+10491,2025-03-27,Customer_134,East,Furniture,Chair,5,1897.96,311.23
+10492,2025-08-11,Customer_193,South,Technology,Monitor,6,1992.36,343.77
+10493,2025-03-26,Customer_055,North,Office Supplies,Notebook,4,464.16,137.49
+10494,2025-10-29,Customer_010,West,Technology,Monitor,2,745.85,158.59
+10495,2025-11-24,Customer_168,North,Office Supplies,Notebook,10,1989.47,428.72
+10496,2025-01-25,Customer_065,West,Technology,Laptop,7,899.74,72.79
+10497,2025-12-26,Customer_170,East,Furniture,Table,1,616.21,132.74
+10498,2025-11-15,Customer_185,North,Technology,Monitor,7,1664.69,126.9
+10499,2025-05-25,Customer_068,South,Furniture,Chair,8,413.32,41.31
+10500,2025-07-03,Customer_054,West,Technology,Mouse,5,337.54,63.13
+10501,2025-06-19,Customer_147,West,Furniture,Chair,1,1349.83,373.52
+10502,2025-03-18,Customer_117,East,Furniture,Chair,2,1811.46,382.37
+10503,2025-05-16,Customer_075,East,Office Supplies,Notebook,2,1630.09,437.74
+10504,2025-12-13,Customer_012,North,Office Supplies,Stapler,2,208.1,49.85
+10505,2025-03-12,Customer_160,East,Technology,Monitor,6,727.9,116.05
+10506,2025-02-17,Customer_117,East,Office Supplies,Printer Paper,3,245.39,36.82
+10507,2025-07-17,Customer_029,South,Technology,Mouse,7,1304.72,325.17
+10508,2025-12-23,Customer_124,West,Technology,Laptop,3,225.35,62.6
+10509,2025-04-03,Customer_187,South,Technology,Mouse,6,1230.49,326.87
+10510,2025-09-05,Customer_168,East,Office Supplies,Notebook,7,892.56,58.76
+10511,2025-01-07,Customer_159,North,Technology,Monitor,6,1047.82,232.68
+10512,2025-08-10,Customer_099,South,Technology,Monitor,8,704.58,154.36
+10513,2025-10-13,Customer_121,West,Technology,Laptop,1,1293.93,115.46
+10514,2025-03-26,Customer_013,South,Furniture,Sofa,6,496.97,145.38
+10515,2025-10-09,Customer_114,West,Technology,Mouse,7,1637.86,114.17
+10516,2025-02-15,Customer_168,North,Office Supplies,Stapler,6,255.04,44.46
+10517,2025-02-22,Customer_024,East,Office Supplies,Stapler,1,1123.12,56.2
+10518,2025-09-18,Customer_014,South,Technology,Monitor,8,1901.7,267.83
+10519,2025-08-21,Customer_195,South,Office Supplies,Stapler,6,1437.51,112.85
+10520,2025-01-02,Customer_028,North,Office Supplies,Printer Paper,5,1104.43,158.46
+10521,2025-03-26,Customer_049,North,Office Supplies,Pen,7,231.78,46.98
+10522,2025-07-21,Customer_107,North,Furniture,Sofa,4,1439.24,110.74
+10523,2025-11-21,Customer_130,South,Technology,Laptop,8,925.63,182.65
+10524,2025-09-13,Customer_124,South,Furniture,Chair,9,1871.91,486.14
+10525,2025-12-21,Customer_156,East,Technology,Monitor,3,225.04,48.24
+10526,2025-09-16,Customer_071,West,Office Supplies,Stapler,10,1833.5,441.13
+10527,2025-06-25,Customer_192,East,Office Supplies,Stapler,3,293.6,58.91
+10528,2025-12-26,Customer_160,East,Technology,Keyboard,9,1272.51,127.53
+10529,2025-12-18,Customer_083,North,Office Supplies,Pen,3,1017.71,227.54
+10530,2025-06-30,Customer_107,East,Technology,Mouse,10,1149.86,249.28
+10531,2025-08-05,Customer_015,South,Furniture,Chair,1,774.12,48.98
+10532,2025-05-17,Customer_076,South,Furniture,Bookcase,5,309.93,20.3
+10533,2025-10-05,Customer_190,South,Furniture,Bookcase,8,222.91,59.52
+10534,2025-11-28,Customer_179,East,Technology,Mouse,4,1031.63,257.09
+10535,2025-12-21,Customer_176,East,Technology,Laptop,7,787.36,227.69
+10536,2025-10-10,Customer_114,South,Furniture,Chair,5,422.11,112.79
+10537,2025-11-21,Customer_199,South,Technology,Keyboard,10,1102.3,221.39
+10538,2025-05-31,Customer_132,North,Office Supplies,Pen,2,390.21,36.46
+10539,2025-07-13,Customer_150,East,Furniture,Sofa,5,1122.07,92.59
+10540,2025-01-03,Customer_153,North,Office Supplies,Stapler,3,99.08,27.96
+10541,2025-11-17,Customer_019,East,Technology,Keyboard,8,1584.02,297.07
+10542,2025-09-27,Customer_107,West,Furniture,Table,9,154.99,27.32
+10543,2025-02-17,Customer_076,South,Office Supplies,Pen,4,1333.4,177.03
+10544,2025-11-13,Customer_003,North,Technology,Mouse,9,1650.9,487.48
+10545,2025-12-09,Customer_160,South,Office Supplies,Stapler,4,1810.9,368.38
+10546,2025-01-21,Customer_099,East,Technology,Keyboard,7,1833.55,524.85
+10547,2025-10-04,Customer_096,West,Technology,Keyboard,1,1824.45,466.2
+10548,2025-09-07,Customer_025,South,Furniture,Bookcase,4,654.22,46.18
+10549,2025-10-03,Customer_055,West,Technology,Laptop,2,437.35,90.7
+10550,2025-02-23,Customer_118,East,Furniture,Sofa,2,1498.84,132.56
+10551,2025-01-20,Customer_019,South,Furniture,Chair,1,372.42,42.07
+10552,2025-05-13,Customer_005,West,Office Supplies,Stapler,8,1267.83,200.64
+10553,2025-12-11,Customer_012,North,Furniture,Chair,10,145.21,34.34
+10554,2025-07-03,Customer_023,East,Technology,Laptop,5,1578.05,197.79
+10555,2025-08-13,Customer_035,West,Office Supplies,Stapler,1,958.5,175.76
+10556,2025-10-07,Customer_187,East,Office Supplies,Pen,5,1361.03,379.1
+10557,2025-01-06,Customer_101,North,Technology,Monitor,2,102.71,19.84
+10558,2025-06-06,Customer_132,South,Furniture,Bookcase,4,837.06,177.02
+10559,2025-03-24,Customer_047,North,Furniture,Table,10,1672.8,164.91
+10560,2025-10-09,Customer_051,West,Office Supplies,Notebook,5,1349.94,152.1
+10561,2025-06-19,Customer_050,East,Office Supplies,Pen,4,218.09,44.68
+10562,2025-09-06,Customer_040,East,Office Supplies,Printer Paper,10,1325.66,296.11
+10563,2025-06-11,Customer_183,West,Office Supplies,Pen,1,640.17,157.75
+10564,2025-05-22,Customer_092,East,Office Supplies,Pen,6,1758.21,291.36
+10565,2025-09-07,Customer_072,South,Technology,Laptop,3,1298.19,91.51
+10566,2025-10-03,Customer_130,North,Furniture,Bookcase,2,1460.3,398.7
+10567,2025-10-25,Customer_067,West,Technology,Mouse,10,441.27,26.11
+10568,2025-12-01,Customer_188,East,Furniture,Bookcase,7,462.15,112.32
+10569,2025-03-10,Customer_062,South,Office Supplies,Notebook,7,740.45,38.98
+10570,2025-09-21,Customer_169,South,Furniture,Sofa,3,374.71,107.61
+10571,2025-09-05,Customer_068,East,Office Supplies,Notebook,4,1527.72,164.9
+10572,2025-04-30,Customer_121,West,Furniture,Table,9,1817.3,254.99
+10573,2025-01-24,Customer_071,East,Furniture,Bookcase,2,1413.4,254.9
+10574,2025-10-24,Customer_168,North,Technology,Monitor,7,1314.28,185.74
+10575,2025-09-22,Customer_089,West,Office Supplies,Stapler,4,1042.42,144.09
+10576,2025-09-04,Customer_059,North,Technology,Laptop,9,1766.43,282.58
+10577,2025-09-21,Customer_155,North,Technology,Keyboard,4,317.48,28.36
+10578,2025-12-05,Customer_123,West,Furniture,Sofa,6,1446.11,246.39
+10579,2025-04-18,Customer_147,South,Technology,Monitor,7,64.44,3.92
+10580,2025-03-10,Customer_047,West,Technology,Laptop,10,310.79,28.46
+10581,2025-11-03,Customer_156,West,Technology,Laptop,5,1895.56,197.42
+10582,2025-09-04,Customer_197,South,Furniture,Table,7,1209.66,300.79
+10583,2025-11-16,Customer_117,North,Technology,Keyboard,3,1453.89,197.25
+10584,2025-04-28,Customer_130,West,Office Supplies,Stapler,3,234.97,23.63
+10585,2025-03-18,Customer_010,North,Technology,Laptop,3,962.22,195.99
+10586,2025-02-17,Customer_199,West,Office Supplies,Pen,10,1087.79,54.72
+10587,2025-09-25,Customer_124,West,Office Supplies,Printer Paper,1,1401.33,220.34
+10588,2025-06-29,Customer_060,North,Technology,Laptop,7,285.09,48.26
+10589,2025-05-26,Customer_002,North,Technology,Mouse,5,394.26,89.61
+10590,2025-09-24,Customer_093,North,Furniture,Sofa,4,1381.78,178.22
+10591,2025-03-21,Customer_094,East,Office Supplies,Printer Paper,5,1712.85,267.02
+10592,2025-12-15,Customer_046,East,Office Supplies,Pen,7,1113.17,210.82
+10593,2025-10-14,Customer_199,West,Technology,Mouse,5,1977.25,384.4
+10594,2025-03-12,Customer_042,North,Technology,Laptop,4,904.26,203.3
+10595,2025-04-20,Customer_176,North,Technology,Mouse,6,1605.69,326.77
+10596,2025-03-24,Customer_154,West,Office Supplies,Notebook,2,1650.05,277.07
+10597,2025-02-15,Customer_186,West,Furniture,Bookcase,4,754.25,152.55
+10598,2025-07-25,Customer_045,West,Technology,Keyboard,10,133.78,32.56
+10599,2025-08-13,Customer_154,South,Furniture,Table,9,586.29,34.24
+10600,2025-11-11,Customer_041,North,Furniture,Chair,6,493.73,24.72
+10601,2025-05-22,Customer_004,North,Office Supplies,Printer Paper,7,822.79,82.34
+10602,2025-02-16,Customer_071,South,Technology,Keyboard,9,1831.72,250.99
+10603,2025-11-07,Customer_105,North,Furniture,Sofa,7,1158.32,133.53
+10604,2025-10-14,Customer_066,East,Furniture,Bookcase,6,1895.09,475.17
+10605,2025-12-22,Customer_087,West,Office Supplies,Stapler,10,977.59,108.33
+10606,2025-12-15,Customer_163,South,Office Supplies,Notebook,8,250.21,16.74
+10607,2025-12-13,Customer_138,North,Technology,Monitor,6,836.6,115.68
+10608,2025-12-25,Customer_088,North,Office Supplies,Pen,5,204.16,44.59
+10609,2025-10-11,Customer_069,South,Furniture,Sofa,6,720.01,196.98
+10610,2025-12-16,Customer_068,South,Furniture,Sofa,4,485.03,53.6
+10611,2025-04-28,Customer_031,North,Furniture,Table,10,724.93,177.42
+10612,2025-12-13,Customer_011,West,Technology,Mouse,10,33.11,8.75
+10613,2025-07-10,Customer_148,East,Technology,Keyboard,8,1798.28,485.98
+10614,2025-09-09,Customer_014,West,Furniture,Bookcase,7,459.74,89.27
+10615,2025-09-02,Customer_199,South,Technology,Laptop,9,707.63,187.59
+10616,2025-08-23,Customer_054,West,Furniture,Sofa,6,1384.64,73.32
+10617,2025-10-25,Customer_141,East,Furniture,Bookcase,6,1233.3,141.74
+10618,2025-05-02,Customer_109,South,Office Supplies,Stapler,10,699.33,67.12
+10619,2025-08-03,Customer_047,South,Technology,Keyboard,6,1711.57,205.23
+10620,2025-10-22,Customer_143,West,Technology,Monitor,2,1447.21,363.28
+10621,2025-07-15,Customer_108,West,Furniture,Table,3,956.51,50.16
+10622,2025-03-10,Customer_146,North,Technology,Keyboard,8,614.07,117.0
+10623,2025-07-23,Customer_162,North,Furniture,Table,1,446.63,50.72
+10624,2025-08-19,Customer_066,East,Technology,Keyboard,5,734.7,139.66
+10625,2025-01-11,Customer_051,South,Office Supplies,Notebook,6,1737.39,505.2
+10626,2025-05-26,Customer_021,West,Office Supplies,Printer Paper,9,985.24,230.68
+10627,2025-11-11,Customer_087,West,Office Supplies,Stapler,3,1739.15,365.47
+10628,2025-11-20,Customer_081,East,Technology,Mouse,2,176.64,24.01
+10629,2025-12-01,Customer_114,East,Office Supplies,Printer Paper,10,1296.4,152.73
+10630,2025-10-28,Customer_033,South,Technology,Mouse,7,351.29,92.58
+10631,2025-12-05,Customer_017,West,Office Supplies,Notebook,4,350.48,26.55
+10632,2025-10-08,Customer_027,East,Furniture,Chair,7,1057.49,316.19
+10633,2025-11-13,Customer_073,West,Furniture,Chair,7,632.55,70.75
+10634,2025-11-17,Customer_170,East,Furniture,Table,9,1680.27,96.02
+10635,2025-06-16,Customer_035,South,Office Supplies,Stapler,9,1871.02,350.14
+10636,2025-10-30,Customer_137,East,Technology,Mouse,10,881.26,185.02
+10637,2025-06-27,Customer_067,South,Office Supplies,Pen,2,894.88,126.58
+10638,2025-06-05,Customer_089,East,Furniture,Chair,9,1634.45,428.2
+10639,2025-08-29,Customer_003,West,Technology,Laptop,8,1894.98,320.76
+10640,2025-05-30,Customer_144,West,Technology,Monitor,1,1105.46,107.39
+10641,2025-07-22,Customer_021,West,Furniture,Table,7,1660.29,174.58
+10642,2025-11-17,Customer_069,West,Furniture,Bookcase,5,1303.94,238.6
+10643,2025-04-07,Customer_159,West,Furniture,Table,3,593.4,124.15
+10644,2025-05-20,Customer_137,North,Technology,Mouse,4,654.87,57.65
+10645,2025-04-06,Customer_003,South,Furniture,Bookcase,5,267.58,42.71
+10646,2025-02-16,Customer_128,East,Furniture,Chair,8,450.03,69.78
+10647,2025-08-26,Customer_038,North,Technology,Laptop,6,178.84,42.5
+10648,2025-05-17,Customer_065,West,Office Supplies,Notebook,9,950.89,93.23
+10649,2025-01-07,Customer_189,North,Furniture,Table,7,1547.03,248.67
+10650,2025-04-12,Customer_100,East,Office Supplies,Notebook,9,1338.7,136.7
+10651,2025-06-15,Customer_164,East,Furniture,Chair,9,1051.43,119.16
+10652,2025-04-12,Customer_112,East,Office Supplies,Notebook,4,1947.08,212.22
+10653,2025-01-08,Customer_003,North,Furniture,Bookcase,10,256.91,63.53
+10654,2025-10-25,Customer_064,South,Technology,Mouse,10,326.88,79.33
+10655,2025-09-13,Customer_180,North,Furniture,Bookcase,1,138.35,29.21
+10656,2025-03-06,Customer_194,East,Office Supplies,Pen,6,1963.72,485.31
+10657,2025-08-13,Customer_035,East,Technology,Monitor,1,1384.71,193.23
+10658,2025-01-21,Customer_049,South,Office Supplies,Stapler,9,603.53,135.35
+10659,2025-10-06,Customer_142,South,Office Supplies,Printer Paper,8,565.14,145.71
+10660,2025-02-05,Customer_094,West,Technology,Monitor,8,605.43,70.13
+10661,2025-01-01,Customer_094,South,Technology,Mouse,3,1768.21,362.37
+10662,2025-06-14,Customer_175,West,Technology,Laptop,9,1641.72,160.01
+10663,2025-10-10,Customer_025,North,Furniture,Bookcase,6,831.41,108.5
+10664,2025-01-23,Customer_026,North,Furniture,Table,1,420.12,71.98
+10665,2025-10-20,Customer_066,North,Technology,Mouse,8,1061.13,239.1
+10666,2025-07-07,Customer_126,North,Furniture,Chair,1,1861.82,190.25
+10667,2025-08-28,Customer_107,East,Technology,Laptop,6,1124.88,320.1
+10668,2025-12-29,Customer_078,North,Furniture,Bookcase,9,100.49,6.79
+10669,2025-04-21,Customer_049,South,Technology,Laptop,2,1455.84,266.3
+10670,2025-09-27,Customer_192,West,Technology,Monitor,10,1258.14,119.18
+10671,2025-02-24,Customer_027,South,Technology,Keyboard,8,1411.05,221.21
+10672,2025-04-03,Customer_154,West,Technology,Mouse,9,688.28,61.63
+10673,2025-06-30,Customer_186,East,Office Supplies,Printer Paper,6,836.44,174.24
+10674,2025-11-08,Customer_066,East,Furniture,Table,7,1536.1,432.47
+10675,2025-08-20,Customer_153,North,Office Supplies,Stapler,1,1458.1,431.22
+10676,2025-09-23,Customer_081,North,Furniture,Bookcase,1,614.66,64.83
+10677,2025-12-20,Customer_036,East,Office Supplies,Pen,2,94.72,13.16
+10678,2025-07-07,Customer_147,West,Technology,Monitor,4,527.36,65.96
+10679,2025-10-19,Customer_177,North,Furniture,Chair,6,1589.95,148.22
+10680,2025-11-01,Customer_021,North,Technology,Keyboard,1,1466.96,284.69
+10681,2025-06-21,Customer_198,South,Office Supplies,Stapler,7,1861.89,149.2
+10682,2025-12-01,Customer_082,South,Technology,Laptop,7,127.17,23.03
+10683,2025-06-17,Customer_101,West,Technology,Monitor,3,120.03,27.95
+10684,2025-11-01,Customer_038,South,Technology,Laptop,4,875.23,215.82
+10685,2025-06-22,Customer_068,North,Furniture,Sofa,10,1495.72,279.76
+10686,2025-07-24,Customer_051,West,Technology,Mouse,3,1528.83,260.25
+10687,2025-07-22,Customer_064,South,Technology,Monitor,9,1239.67,289.98
+10688,2025-02-06,Customer_029,West,Office Supplies,Stapler,6,1375.78,266.91
+10689,2025-08-05,Customer_007,East,Office Supplies,Printer Paper,4,655.06,130.01
+10690,2025-03-28,Customer_060,South,Office Supplies,Stapler,10,308.72,18.9
+10691,2025-12-17,Customer_159,South,Office Supplies,Pen,2,242.5,15.43
+10692,2025-05-28,Customer_085,South,Furniture,Bookcase,2,624.13,104.73
+10693,2025-10-03,Customer_124,South,Furniture,Table,9,1056.07,121.09
+10694,2025-12-22,Customer_012,East,Technology,Laptop,7,1174.35,253.52
+10695,2025-03-29,Customer_014,West,Furniture,Bookcase,4,1582.59,323.63
+10696,2025-12-02,Customer_169,East,Furniture,Chair,7,1327.54,286.41
+10697,2025-02-25,Customer_182,North,Furniture,Bookcase,7,477.71,69.35
+10698,2025-06-11,Customer_144,North,Office Supplies,Notebook,3,413.77,120.7
+10699,2025-01-21,Customer_005,East,Furniture,Bookcase,6,990.07,233.75
+10700,2025-12-17,Customer_129,East,Office Supplies,Printer Paper,5,487.69,143.65
+10701,2025-02-01,Customer_008,East,Technology,Keyboard,7,1783.0,452.37
+10702,2025-04-26,Customer_098,South,Furniture,Bookcase,7,1320.72,95.02
+10703,2025-08-02,Customer_085,West,Furniture,Table,7,1941.66,538.68
+10704,2025-10-05,Customer_052,South,Furniture,Table,3,1170.44,258.68
+10705,2025-06-08,Customer_038,South,Technology,Monitor,7,1991.46,585.38
+10706,2025-06-12,Customer_187,North,Furniture,Chair,3,648.84,175.13
+10707,2025-06-13,Customer_164,East,Office Supplies,Stapler,5,897.15,254.29
+10708,2025-03-19,Customer_157,East,Furniture,Chair,3,385.8,92.83
+10709,2025-11-07,Customer_092,North,Technology,Monitor,10,479.72,106.42
+10710,2025-12-19,Customer_167,East,Office Supplies,Pen,9,1695.35,283.45
+10711,2025-04-05,Customer_009,West,Office Supplies,Stapler,8,292.28,28.74
+10712,2025-01-08,Customer_194,South,Office Supplies,Stapler,4,1489.89,442.59
+10713,2025-02-03,Customer_118,South,Furniture,Sofa,10,990.09,129.92
+10714,2025-08-07,Customer_081,West,Office Supplies,Notebook,10,1475.96,214.15
+10715,2025-11-10,Customer_011,South,Technology,Laptop,9,236.45,38.83
+10716,2025-09-23,Customer_162,North,Technology,Mouse,1,1124.25,201.28
+10717,2025-04-08,Customer_074,West,Office Supplies,Stapler,7,1771.11,431.12
+10718,2025-03-27,Customer_037,West,Office Supplies,Printer Paper,10,1839.68,409.31
+10719,2025-11-27,Customer_179,South,Office Supplies,Notebook,9,244.08,59.72
+10720,2025-07-21,Customer_183,South,Office Supplies,Printer Paper,8,69.33,11.33
+10721,2025-08-21,Customer_042,North,Furniture,Bookcase,6,1389.6,384.63
+10722,2025-02-16,Customer_187,South,Furniture,Sofa,6,188.91,42.85
+10723,2025-07-13,Customer_145,South,Technology,Mouse,1,1541.16,428.54
+10724,2025-03-25,Customer_197,West,Furniture,Table,1,850.77,108.37
+10725,2025-05-28,Customer_001,East,Technology,Monitor,2,1799.11,521.94
+10726,2025-01-07,Customer_127,South,Office Supplies,Stapler,8,1096.13,56.38
+10727,2025-04-22,Customer_154,North,Technology,Mouse,8,832.1,58.12
+10728,2025-05-06,Customer_054,North,Technology,Keyboard,10,1264.7,322.54
+10729,2025-04-05,Customer_171,East,Furniture,Chair,6,92.71,24.43
+10730,2025-06-19,Customer_173,East,Furniture,Chair,2,845.57,79.96
+10731,2025-11-09,Customer_010,North,Technology,Monitor,8,1503.68,210.59
+10732,2025-06-03,Customer_141,North,Office Supplies,Printer Paper,7,1644.12,393.95
+10733,2025-05-30,Customer_135,West,Office Supplies,Pen,2,1395.35,165.49
+10734,2025-09-26,Customer_162,North,Furniture,Table,10,135.21,26.07
+10735,2025-09-05,Customer_135,East,Technology,Keyboard,7,1225.51,158.24
+10736,2025-03-08,Customer_047,South,Technology,Mouse,9,1463.79,255.34
+10737,2025-12-29,Customer_031,South,Office Supplies,Pen,1,254.05,42.23
+10738,2025-11-12,Customer_164,South,Office Supplies,Stapler,1,680.91,129.44
+10739,2025-01-06,Customer_077,East,Technology,Monitor,5,523.75,35.07
+10740,2025-01-04,Customer_008,South,Furniture,Bookcase,6,804.18,154.59
+10741,2025-04-10,Customer_166,South,Office Supplies,Printer Paper,8,1834.0,457.24
+10742,2025-09-04,Customer_106,North,Furniture,Sofa,9,1793.94,297.11
+10743,2025-09-24,Customer_176,East,Office Supplies,Printer Paper,9,1081.05,110.34
+10744,2025-07-01,Customer_097,South,Furniture,Table,5,1684.66,227.07
+10745,2025-10-20,Customer_193,East,Technology,Mouse,3,1198.48,318.97
+10746,2025-12-28,Customer_061,East,Office Supplies,Notebook,5,839.46,146.29
+10747,2025-08-20,Customer_010,South,Office Supplies,Pen,9,618.59,48.29
+10748,2025-02-17,Customer_088,West,Office Supplies,Notebook,8,1811.81,160.38
+10749,2025-09-26,Customer_133,South,Office Supplies,Printer Paper,3,1543.57,115.09
+10750,2025-04-16,Customer_030,North,Technology,Laptop,8,787.42,209.61
+10751,2025-06-09,Customer_134,East,Furniture,Chair,6,944.41,58.11
+10752,2025-01-12,Customer_071,East,Technology,Keyboard,4,655.34,64.31
+10753,2025-08-14,Customer_004,North,Technology,Laptop,5,315.66,37.38
+10754,2025-04-16,Customer_181,East,Technology,Keyboard,9,650.6,55.55
+10755,2025-10-21,Customer_139,West,Furniture,Table,2,636.53,173.81
+10756,2025-01-26,Customer_099,North,Furniture,Chair,8,1808.52,113.24
+10757,2025-02-14,Customer_162,West,Office Supplies,Stapler,3,1415.26,386.11
+10758,2025-11-12,Customer_172,North,Office Supplies,Printer Paper,6,1638.54,373.96
+10759,2025-08-27,Customer_120,North,Technology,Monitor,2,1629.45,456.12
+10760,2025-08-22,Customer_158,East,Office Supplies,Stapler,8,478.75,50.72
+10761,2025-07-06,Customer_117,West,Office Supplies,Pen,6,1581.78,428.03
+10762,2025-01-16,Customer_044,East,Furniture,Sofa,2,715.85,118.34
+10763,2025-06-28,Customer_028,East,Technology,Monitor,9,223.81,56.93
+10764,2025-10-12,Customer_106,South,Technology,Laptop,5,1074.84,161.45
+10765,2025-11-14,Customer_178,West,Furniture,Table,8,779.96,105.43
+10766,2025-08-11,Customer_172,North,Technology,Keyboard,9,1394.38,130.06
+10767,2025-12-31,Customer_143,North,Technology,Mouse,2,1192.48,197.63
+10768,2025-08-16,Customer_153,West,Furniture,Bookcase,7,157.82,12.18
+10769,2025-06-17,Customer_149,North,Office Supplies,Notebook,2,450.87,38.2
+10770,2025-03-17,Customer_148,West,Technology,Monitor,8,1071.89,158.1
+10771,2025-04-11,Customer_078,West,Furniture,Bookcase,5,1149.15,319.81
+10772,2025-06-26,Customer_033,East,Furniture,Chair,10,1973.11,298.04
+10773,2025-02-01,Customer_092,North,Office Supplies,Notebook,1,1412.64,360.49
+10774,2025-05-25,Customer_082,West,Furniture,Table,7,1410.4,209.54
+10775,2025-07-27,Customer_036,South,Office Supplies,Stapler,9,438.21,40.91
+10776,2025-10-12,Customer_172,South,Office Supplies,Printer Paper,7,325.45,97.43
+10777,2025-03-10,Customer_169,West,Furniture,Chair,1,305.11,82.75
+10778,2025-03-11,Customer_179,West,Furniture,Table,7,1723.1,471.09
+10779,2025-11-16,Customer_099,East,Furniture,Sofa,9,859.77,219.26
+10780,2025-04-26,Customer_188,South,Furniture,Sofa,10,34.71,6.06
+10781,2025-12-31,Customer_009,North,Technology,Keyboard,7,1854.6,359.96
+10782,2025-10-18,Customer_021,South,Office Supplies,Printer Paper,2,1168.93,339.5
+10783,2025-09-27,Customer_023,South,Office Supplies,Stapler,9,174.9,47.66
+10784,2025-08-30,Customer_014,East,Technology,Laptop,9,1600.23,205.03
+10785,2025-10-01,Customer_188,East,Furniture,Sofa,8,1035.07,173.18
+10786,2025-08-04,Customer_153,East,Office Supplies,Printer Paper,5,351.67,78.69
+10787,2025-10-16,Customer_169,East,Office Supplies,Notebook,8,1164.72,225.04
+10788,2025-11-16,Customer_072,East,Furniture,Bookcase,8,183.37,32.35
+10789,2025-03-09,Customer_029,South,Technology,Keyboard,5,1718.56,92.03
+10790,2025-10-30,Customer_180,South,Technology,Monitor,8,752.14,70.59
+10791,2025-09-06,Customer_153,South,Furniture,Chair,6,1968.46,574.47
+10792,2025-09-11,Customer_043,South,Office Supplies,Stapler,4,1328.12,307.46
+10793,2025-10-23,Customer_030,North,Technology,Keyboard,1,1291.68,308.54
+10794,2025-03-27,Customer_193,South,Office Supplies,Stapler,8,616.71,145.88
+10795,2025-07-14,Customer_112,North,Technology,Mouse,8,540.0,98.61
+10796,2025-05-28,Customer_011,North,Office Supplies,Stapler,6,1924.29,424.73
+10797,2025-09-30,Customer_070,East,Technology,Keyboard,7,1228.76,261.75
+10798,2025-05-19,Customer_198,South,Office Supplies,Notebook,5,1315.6,194.43
+10799,2025-12-11,Customer_047,East,Technology,Monitor,9,688.07,153.14
+10800,2025-10-08,Customer_027,West,Furniture,Chair,2,43.68,3.25
+10801,2025-06-29,Customer_024,North,Furniture,Bookcase,5,402.3,22.5
+10802,2025-11-01,Customer_031,North,Technology,Monitor,10,1283.4,291.36
+10803,2025-11-06,Customer_029,South,Furniture,Sofa,10,1610.34,154.9
+10804,2025-05-10,Customer_071,West,Office Supplies,Stapler,2,1284.79,360.61
+10805,2025-12-21,Customer_199,North,Technology,Keyboard,5,340.69,23.34
+10806,2025-07-15,Customer_046,West,Office Supplies,Printer Paper,1,531.31,134.53
+10807,2025-02-05,Customer_028,South,Office Supplies,Pen,10,797.42,168.55
+10808,2025-10-04,Customer_184,East,Office Supplies,Pen,10,1293.81,359.88
+10809,2025-02-22,Customer_115,North,Furniture,Chair,2,1151.26,129.69
+10810,2025-09-12,Customer_180,East,Furniture,Chair,1,1335.92,155.78
+10811,2025-07-20,Customer_123,West,Technology,Laptop,9,1421.06,344.96
+10812,2025-07-26,Customer_177,West,Technology,Laptop,9,467.18,68.26
+10813,2025-03-04,Customer_162,North,Technology,Keyboard,6,1370.03,205.72
+10814,2025-07-07,Customer_075,South,Technology,Keyboard,2,1685.54,404.72
+10815,2025-04-01,Customer_100,North,Technology,Laptop,7,1328.25,165.66
+10816,2025-11-19,Customer_189,South,Technology,Keyboard,8,188.03,39.15
+10817,2025-03-13,Customer_126,West,Furniture,Table,1,1445.08,286.47
+10818,2025-02-02,Customer_116,North,Technology,Keyboard,8,1077.2,278.52
+10819,2025-01-19,Customer_031,South,Office Supplies,Notebook,6,1579.8,95.9
+10820,2025-12-01,Customer_019,North,Technology,Mouse,9,314.93,61.36
+10821,2025-03-14,Customer_063,South,Office Supplies,Notebook,8,1816.21,371.58
+10822,2025-01-08,Customer_157,South,Furniture,Chair,5,1645.06,122.27
+10823,2025-10-30,Customer_057,North,Furniture,Chair,2,1004.34,250.88
+10824,2025-04-14,Customer_148,South,Office Supplies,Printer Paper,7,661.99,194.6
+10825,2025-06-14,Customer_071,South,Furniture,Chair,10,363.43,23.92
+10826,2025-08-01,Customer_149,North,Furniture,Bookcase,9,346.71,38.45
+10827,2025-03-10,Customer_002,North,Furniture,Sofa,3,50.95,8.75
+10828,2025-04-02,Customer_122,South,Furniture,Bookcase,7,1393.14,345.58
+10829,2025-04-16,Customer_045,North,Furniture,Bookcase,9,911.83,100.13
+10830,2025-11-02,Customer_078,East,Furniture,Sofa,10,1901.59,393.24
+10831,2025-08-03,Customer_025,East,Furniture,Table,4,252.67,46.12
+10832,2025-10-04,Customer_071,North,Technology,Monitor,8,1545.26,331.97
+10833,2025-04-10,Customer_012,North,Furniture,Table,8,1005.08,90.4
+10834,2025-11-27,Customer_195,West,Office Supplies,Printer Paper,4,880.65,117.63
+10835,2025-01-23,Customer_125,North,Furniture,Chair,9,368.26,90.73
+10836,2025-02-06,Customer_192,East,Furniture,Sofa,10,1167.93,180.76
+10837,2025-04-28,Customer_052,West,Furniture,Bookcase,4,214.17,50.21
+10838,2025-04-23,Customer_038,South,Furniture,Sofa,10,979.13,266.93
+10839,2025-11-09,Customer_050,East,Office Supplies,Pen,7,759.5,124.89
+10840,2025-05-19,Customer_072,South,Furniture,Bookcase,3,83.55,16.06
+10841,2025-02-26,Customer_076,South,Office Supplies,Stapler,7,358.98,48.78
+10842,2025-11-23,Customer_023,West,Technology,Monitor,10,1940.87,511.91
+10843,2025-09-25,Customer_004,West,Office Supplies,Pen,10,957.51,158.65
+10844,2025-05-07,Customer_152,South,Furniture,Bookcase,7,1167.34,318.63
+10845,2025-10-21,Customer_197,North,Furniture,Sofa,1,99.32,16.65
+10846,2025-08-06,Customer_026,West,Technology,Mouse,8,1623.24,363.87
+10847,2025-09-11,Customer_105,South,Furniture,Chair,9,1511.1,337.41
+10848,2025-03-09,Customer_123,East,Office Supplies,Printer Paper,4,1302.33,94.66
+10849,2025-03-24,Customer_117,West,Technology,Mouse,10,1499.63,84.13
+10850,2025-03-12,Customer_119,North,Technology,Mouse,3,1583.92,225.88
+10851,2025-11-18,Customer_193,East,Furniture,Sofa,6,1071.22,132.99
+10852,2025-12-24,Customer_015,East,Technology,Monitor,2,1248.5,167.2
+10853,2025-01-27,Customer_094,South,Furniture,Sofa,6,941.4,56.69
+10854,2025-11-28,Customer_086,South,Technology,Laptop,9,1424.49,144.13
+10855,2025-10-04,Customer_193,South,Furniture,Sofa,10,1744.84,393.83
+10856,2025-06-14,Customer_017,East,Office Supplies,Printer Paper,9,1366.85,163.05
+10857,2025-06-26,Customer_182,East,Office Supplies,Stapler,9,1062.83,85.75
+10858,2025-08-20,Customer_023,North,Technology,Keyboard,2,392.94,106.48
+10859,2025-07-20,Customer_179,South,Furniture,Bookcase,2,236.54,28.14
+10860,2025-09-12,Customer_107,South,Furniture,Table,9,1905.17,106.07
+10861,2025-08-31,Customer_049,North,Office Supplies,Stapler,8,1480.66,81.98
+10862,2025-01-12,Customer_084,West,Furniture,Bookcase,7,1165.84,249.42
+10863,2025-10-31,Customer_079,South,Technology,Mouse,8,622.08,51.63
+10864,2025-05-14,Customer_013,South,Furniture,Sofa,6,1942.03,470.82
+10865,2025-06-30,Customer_138,East,Office Supplies,Stapler,3,1244.89,112.29
+10866,2025-04-04,Customer_082,South,Furniture,Table,3,491.05,29.6
+10867,2025-08-14,Customer_171,East,Office Supplies,Printer Paper,3,426.21,96.66
+10868,2025-06-26,Customer_078,North,Furniture,Bookcase,8,1088.94,98.71
+10869,2025-01-13,Customer_040,North,Office Supplies,Stapler,3,1896.62,534.76
+10870,2025-10-07,Customer_194,South,Technology,Keyboard,5,958.34,117.36
+10871,2025-10-17,Customer_011,South,Technology,Mouse,6,1384.51,322.47
+10872,2025-12-14,Customer_057,West,Technology,Laptop,5,69.1,14.12
+10873,2025-07-02,Customer_135,South,Furniture,Bookcase,1,1224.14,120.93
+10874,2025-05-23,Customer_172,North,Furniture,Chair,2,1086.06,175.25
+10875,2025-09-20,Customer_015,East,Office Supplies,Pen,8,649.16,130.66
+10876,2025-07-23,Customer_089,East,Furniture,Sofa,6,784.5,41.62
+10877,2025-06-07,Customer_107,West,Office Supplies,Notebook,4,1461.15,235.33
+10878,2025-05-28,Customer_023,South,Furniture,Sofa,7,296.34,58.32
+10879,2025-04-17,Customer_152,West,Office Supplies,Stapler,9,1973.54,131.3
+10880,2025-02-15,Customer_182,South,Furniture,Sofa,5,840.74,158.86
+10881,2025-04-13,Customer_078,East,Furniture,Sofa,5,1116.66,67.62
+10882,2025-09-10,Customer_068,East,Technology,Mouse,4,73.14,3.7
+10883,2025-11-24,Customer_107,South,Technology,Mouse,2,1314.55,359.1
+10884,2025-09-09,Customer_018,East,Technology,Monitor,1,256.32,30.58
+10885,2025-10-25,Customer_178,North,Office Supplies,Stapler,5,1263.43,213.53
+10886,2025-07-11,Customer_082,West,Technology,Laptop,5,342.44,22.13
+10887,2025-12-21,Customer_163,East,Furniture,Bookcase,3,124.72,17.5
+10888,2025-01-25,Customer_050,South,Office Supplies,Printer Paper,9,1285.11,88.94
+10889,2025-02-18,Customer_176,East,Technology,Monitor,9,658.76,85.01
+10890,2025-05-19,Customer_037,North,Technology,Keyboard,2,1078.15,148.68
+10891,2025-03-12,Customer_042,North,Technology,Keyboard,6,1562.04,238.99
+10892,2025-04-22,Customer_177,North,Furniture,Table,4,1594.31,302.38
+10893,2025-08-02,Customer_123,East,Office Supplies,Notebook,2,1641.31,460.97
+10894,2025-06-09,Customer_153,East,Technology,Keyboard,3,1637.74,446.17
+10895,2025-03-30,Customer_033,South,Technology,Keyboard,1,1494.03,119.0
+10896,2025-12-19,Customer_109,North,Furniture,Bookcase,3,435.49,128.59
+10897,2025-02-09,Customer_169,North,Furniture,Sofa,7,104.18,8.02
+10898,2025-08-29,Customer_194,North,Furniture,Bookcase,1,151.17,32.79
+10899,2025-03-05,Customer_090,North,Technology,Monitor,10,1804.33,173.57
+10900,2025-02-16,Customer_129,South,Furniture,Bookcase,10,708.72,63.88
+10901,2025-09-16,Customer_136,South,Technology,Laptop,2,1642.78,395.6
+10902,2025-04-09,Customer_055,West,Office Supplies,Pen,9,28.57,6.61
+10903,2025-07-07,Customer_091,West,Technology,Monitor,8,1353.58,104.0
+10904,2025-08-06,Customer_032,West,Furniture,Table,7,243.43,72.09
+10905,2025-02-26,Customer_143,North,Technology,Monitor,8,1529.3,345.9
+10906,2025-02-12,Customer_189,East,Office Supplies,Stapler,2,781.87,128.41
+10907,2025-12-18,Customer_110,South,Office Supplies,Pen,9,826.42,244.82
+10908,2025-02-05,Customer_173,North,Office Supplies,Printer Paper,3,45.32,9.9
+10909,2025-07-22,Customer_152,North,Office Supplies,Notebook,2,303.87,45.63
+10910,2025-03-28,Customer_104,North,Furniture,Bookcase,4,690.49,137.23
+10911,2025-04-30,Customer_152,East,Office Supplies,Stapler,5,1534.34,370.53
+10912,2025-11-26,Customer_125,East,Office Supplies,Printer Paper,8,1340.02,385.3
+10913,2025-03-17,Customer_161,South,Office Supplies,Notebook,2,516.37,90.01
+10914,2025-01-16,Customer_046,West,Furniture,Chair,2,1006.31,57.04
+10915,2025-11-06,Customer_195,North,Technology,Keyboard,3,619.45,127.49
+10916,2025-12-05,Customer_126,East,Technology,Mouse,8,419.82,90.48
+10917,2025-10-05,Customer_031,West,Office Supplies,Notebook,1,1981.61,535.1
+10918,2025-08-19,Customer_143,East,Office Supplies,Stapler,8,930.12,54.15
+10919,2025-12-28,Customer_125,North,Furniture,Sofa,7,286.29,65.54
+10920,2025-10-19,Customer_122,South,Technology,Mouse,9,1377.04,265.84
+10921,2025-09-17,Customer_158,East,Furniture,Sofa,5,999.49,292.57
+10922,2025-05-26,Customer_094,East,Office Supplies,Notebook,1,1189.12,97.57
+10923,2025-10-26,Customer_092,West,Furniture,Bookcase,7,212.75,28.99
+10924,2025-06-29,Customer_022,North,Furniture,Table,4,484.55,62.03
+10925,2025-06-06,Customer_118,West,Furniture,Bookcase,3,59.03,7.76
+10926,2025-10-18,Customer_006,East,Technology,Mouse,5,60.4,10.11
+10927,2025-07-13,Customer_026,South,Technology,Mouse,6,1153.63,290.81
+10928,2025-06-22,Customer_112,South,Office Supplies,Printer Paper,3,1237.36,174.26
+10929,2025-09-12,Customer_077,West,Technology,Laptop,9,443.88,51.62
+10930,2025-04-26,Customer_018,West,Technology,Laptop,10,207.57,27.86
+10931,2025-08-07,Customer_077,West,Furniture,Bookcase,2,1310.04,164.36
+10932,2025-12-06,Customer_132,West,Technology,Keyboard,4,840.34,94.8
+10933,2025-12-10,Customer_048,West,Technology,Monitor,1,1263.13,226.17
+10934,2025-04-20,Customer_158,West,Technology,Mouse,5,1875.58,343.57
+10935,2025-10-17,Customer_062,South,Technology,Laptop,9,417.28,69.11
+10936,2025-12-17,Customer_017,South,Office Supplies,Stapler,7,650.93,167.65
+10937,2025-07-31,Customer_104,South,Office Supplies,Printer Paper,3,527.76,105.71
+10938,2025-02-28,Customer_119,West,Furniture,Table,1,506.26,130.01
+10939,2025-10-14,Customer_008,East,Office Supplies,Stapler,1,419.94,49.63
+10940,2025-05-23,Customer_006,North,Technology,Monitor,1,1928.3,330.63
+10941,2025-02-12,Customer_094,North,Office Supplies,Printer Paper,2,1803.14,273.63
+10942,2025-07-23,Customer_031,East,Technology,Monitor,4,241.63,56.45
+10943,2025-09-12,Customer_085,West,Furniture,Table,10,262.11,65.97
+10944,2025-05-01,Customer_071,West,Office Supplies,Pen,3,231.49,23.97
+10945,2025-07-29,Customer_029,East,Office Supplies,Notebook,8,1076.27,242.06
+10946,2025-10-07,Customer_038,East,Office Supplies,Stapler,4,1927.36,520.11
+10947,2025-09-01,Customer_156,North,Technology,Keyboard,5,61.73,18.01
+10948,2025-12-06,Customer_180,East,Furniture,Table,5,1114.4,141.88
+10949,2025-12-17,Customer_101,East,Furniture,Table,8,789.17,218.95
+10950,2025-06-04,Customer_113,East,Furniture,Table,5,436.57,118.99
+10951,2025-11-26,Customer_126,West,Office Supplies,Notebook,5,1735.56,443.96
+10952,2025-07-31,Customer_130,North,Office Supplies,Stapler,2,1652.31,371.14
+10953,2025-06-30,Customer_165,South,Office Supplies,Printer Paper,8,1396.52,335.85
+10954,2025-11-19,Customer_081,North,Office Supplies,Pen,1,813.31,168.42
+10955,2025-02-26,Customer_167,South,Furniture,Table,9,1432.86,346.61
+10956,2025-11-01,Customer_035,East,Technology,Mouse,6,913.95,245.28
+10957,2025-03-30,Customer_047,West,Technology,Keyboard,5,413.35,63.5
+10958,2025-07-13,Customer_166,South,Technology,Monitor,1,1897.26,532.71
+10959,2025-02-15,Customer_103,West,Office Supplies,Pen,5,1408.5,129.85
+10960,2025-11-04,Customer_146,North,Office Supplies,Pen,2,1916.91,177.37
+10961,2025-01-08,Customer_058,South,Technology,Mouse,8,1657.97,287.72
+10962,2025-04-08,Customer_053,South,Office Supplies,Printer Paper,8,776.51,122.55
+10963,2025-05-25,Customer_008,East,Technology,Monitor,7,377.13,93.57
+10964,2025-05-15,Customer_118,North,Furniture,Sofa,4,751.88,166.22
+10965,2025-01-06,Customer_055,West,Office Supplies,Pen,6,1949.31,291.2
+10966,2025-12-29,Customer_086,South,Office Supplies,Printer Paper,2,208.65,13.5
+10967,2025-08-30,Customer_078,West,Office Supplies,Notebook,1,522.24,107.01
+10968,2025-12-10,Customer_044,West,Office Supplies,Pen,9,101.43,9.62
+10969,2025-06-23,Customer_037,East,Office Supplies,Pen,2,648.29,118.38
+10970,2025-03-01,Customer_072,East,Office Supplies,Notebook,3,1008.44,295.82
+10971,2025-08-09,Customer_133,East,Office Supplies,Printer Paper,10,1662.59,468.32
+10972,2025-08-12,Customer_169,West,Furniture,Bookcase,8,1532.08,134.54
+10973,2025-01-28,Customer_067,South,Furniture,Table,1,475.12,28.02
+10974,2025-12-28,Customer_011,West,Office Supplies,Stapler,2,1990.5,560.93
+10975,2025-07-02,Customer_038,North,Technology,Mouse,8,996.12,260.45
+10976,2025-06-28,Customer_131,East,Furniture,Table,5,377.7,34.78
+10977,2025-10-16,Customer_197,South,Technology,Monitor,10,1996.05,101.86
+10978,2025-08-02,Customer_007,East,Furniture,Table,8,1360.28,369.78
+10979,2025-12-15,Customer_028,East,Technology,Laptop,7,759.65,214.44
+10980,2025-03-20,Customer_117,East,Furniture,Chair,8,1664.78,357.74
+10981,2025-11-01,Customer_116,East,Technology,Laptop,6,1940.15,415.28
+10982,2025-10-19,Customer_015,North,Furniture,Table,1,1607.08,194.04
+10983,2025-10-08,Customer_198,West,Technology,Mouse,2,809.74,76.52
+10984,2025-02-15,Customer_166,South,Furniture,Table,3,789.24,118.86
+10985,2025-03-03,Customer_176,South,Office Supplies,Stapler,7,1477.06,414.2
+10986,2025-07-03,Customer_100,West,Technology,Laptop,6,1035.05,178.45
+10987,2025-05-18,Customer_158,South,Technology,Mouse,2,1517.85,383.63
+10988,2025-08-11,Customer_119,South,Technology,Mouse,2,100.07,13.55
+10989,2025-11-28,Customer_022,East,Technology,Monitor,8,1064.01,225.36
+10990,2025-08-28,Customer_176,East,Office Supplies,Notebook,8,614.78,182.0
+10991,2025-05-08,Customer_012,North,Technology,Mouse,5,1145.7,215.1
+10992,2025-09-19,Customer_065,East,Office Supplies,Stapler,2,940.02,216.28
+10993,2025-05-11,Customer_119,South,Technology,Laptop,9,52.21,12.28
+10994,2025-04-04,Customer_081,West,Office Supplies,Notebook,2,844.18,190.86
+10995,2025-12-10,Customer_048,South,Office Supplies,Printer Paper,6,1934.1,518.02
+10996,2025-04-05,Customer_102,North,Furniture,Bookcase,2,878.92,47.88
+10997,2025-01-07,Customer_191,West,Furniture,Sofa,8,1389.78,371.34
+10998,2025-06-05,Customer_035,North,Technology,Keyboard,7,1613.19,116.0
+10999,2025-04-08,Customer_167,South,Furniture,Chair,4,1720.84,176.05
+11000,2025-11-29,Customer_119,South,Furniture,Sofa,9,398.01,49.84

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sales Performance Analytics Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📊 Sales Performance Analytics Dashboard</h1>
+
+    <!-- KPI Cards -->
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h2>Total Sales</h2>
+
+            <p>₹ {{ "{:,.2f}".format(total_sales) }}</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Total Profit</h2>
+
+            <p>₹ {{ "{:,.2f}".format(total_profit) }}</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Total Orders</h2>
+
+            <p>{{ total_orders }}</p>
+
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+
+    <h2 class="heading">Sales Charts</h2>
+
+    <div class="charts">
+
+        <div class="chart-box">
+
+            <h3>Sales by Region</h3>
+
+            <img src="{{ url_for('static', filename='images/region_sales.png') }}">
+
+        </div>
+
+        <div class="chart-box">
+
+            <h3>Category-wise Sales</h3>
+
+            <img src="{{ url_for('static', filename='images/category_sales.png') }}">
+
+        </div>
+
+        <div class="chart-box">
+
+            <h3>Monthly Sales</h3>
+
+            <img src="{{ url_for('static', filename='images/monthly_sales.png') }}">
+
+        </div>
+
+    </div>
+
+    <!-- Data Table -->
+
+    <h2 class="heading">Sales Dataset</h2>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>Order ID</th>
+            <th>Date</th>
+            <th>Customer</th>
+            <th>Region</th>
+            <th>Category</th>
+            <th>Product</th>
+            <th>Sales</th>
+            <th>Profit</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% for row in data %}
+
+        <tr>
+
+            <td>{{ row["Order ID"] }}</td>
+            <td>{{ row["Order Date"] }}</td>
+            <td>{{ row["Customer"] }}</td>
+            <td>{{ row["Region"] }}</td>
+            <td>{{ row["Category"] }}</td>
+            <td>{{ row["Product"] }}</td>
+            <td>₹ {{ row["Sales"] }}</td>
+            <td>₹ {{ row["Profit"] }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+
+</html>
